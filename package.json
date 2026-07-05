@@ -1,0 +1,14 @@
+{
+  "name": "flappysol-bot",
+  "version": "1.0.0",
+  "description": "Auto-play bot for https://www.flappysol.gg/",
+  "type": "module",
+  "scripts": {
+    "bot": "node run-bot.js",
+    "bot:headed": "node run-bot.js --headed",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
